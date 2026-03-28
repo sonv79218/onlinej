@@ -1,0 +1,34 @@
+:root {
+  --bg: #f4f7f2;
+  --surface: #ffffff;
+  --line: #d8e0d4;
+  --text: #223027;
+  --muted: #59695c;
+  --brand: #2f7a4e;
+  --brand-dark: #22593a;
+  --danger: #b83535;
+  --mono: "Courier New", Courier, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top left, #e7efe2, #f4f7f2 45%);
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
